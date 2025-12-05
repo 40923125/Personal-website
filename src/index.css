@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .animate-spin-slow {
+    animation: spin 8s linear infinite;
+  }
+
+  .animate-spin-slower {
+    animation: spin 12s linear infinite;
+  }
+
+  .bg-grid-pattern {
+    background-image:
+      linear-gradient(rgba(6, 182, 212, 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(6, 182, 212, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  .bg-circuit-pattern {
+    background-image:
+      repeating-linear-gradient(0deg, rgba(6, 182, 212, 0.1) 0px, transparent 1px, transparent 20px, rgba(6, 182, 212, 0.1) 21px),
+      repeating-linear-gradient(90deg, rgba(6, 182, 212, 0.1) 0px, transparent 1px, transparent 20px, rgba(6, 182, 212, 0.1) 21px);
+  }
+
+  .bg-blueprint-pattern {
+    background-image:
+      linear-gradient(rgba(59, 130, 246, 0.1) 2px, transparent 2px),
+      linear-gradient(90deg, rgba(59, 130, 246, 0.1) 2px, transparent 2px),
+      linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+    background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+    background-position: -2px -2px, -2px -2px, -1px -1px, -1px -1px;
+  }
+}
